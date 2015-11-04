@@ -9,22 +9,23 @@
 
 **Myyjän tarina**t
 1. Haluan tallentaa uusia asiakkaita.
-* a. Nimi
-*    b. Puhelin
-*    c. Sähköposti
-*    d. Valokuva
-*    e. Maa
-*    f. Osoite
-*    g. Vastuumyyjä
+* Nimi
+* Puhelin
+* Sähköposti
+* Valokuva
+* Maa
+* Osoite
+* Vastuumyyjä
 
 2. Haluan tallentaa uusia asiakasyrityksiä.
-   * a. Nimi
-*    b. Puhelin
-*    c. Osoite
-*    d. Nettisivu
-*    e. Y-­tunnus
+   * Nimi
+*    Puhelin
+*    Osoite
+*    Nettisivu
+*    Y-­tunnus
 
 3. Haluan liittää asiakkaat yrityksiin.
+
 
 14. Haluan tallentaa tiedot uudesta kaupasta.
     * a. Vastuumyyjä (minä)
