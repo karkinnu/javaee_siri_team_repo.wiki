@@ -1,1 +1,19 @@
 4.11 GitHub testailua
+
+https://github.com/karkinnu/javaee_team_repo
+
+Riliisin tekeminen paikallisesti
+git tag -a 1.0.0 -m "Release of version 1.0.0"
+
+Tagien siirto keskusvarastoon
+git push –tags 
+git push origin tag 1.0.0 
+
+Tagien tarkastelu
+git tag -l
+
+Tagin poisto paikallisesti
+git tag -d tagin_nimi
+
+Tagin poisto keskusvarastosta
+ git push --delete origin tagin_nimi
