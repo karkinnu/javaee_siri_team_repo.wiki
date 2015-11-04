@@ -1,15 +1,15 @@
-==Siri - Java harjoitusprojekti
+Siri - Java harjoitusprojekti
 
 
 Tiimin jäsenet:
 
-Jouni Hämäläinen (BuildMasteri)
+. . . . Jouni Hämäläinen (BuildMasteri)
 
-Kari Kinnunen (Projektipäälikkö)
+. . . . Kari Kinnunen (Projektipäälikkö)
 
-Mika Manninen (GitHub, CSS)
+. . . . Mika Manninen (GitHub, CSS)
 
-Seija Karttunen (Arkkitehti ja Scrum Master)
+. . . . Seija Karttunen (Arkkitehti ja Scrum Master)
 
 
 
