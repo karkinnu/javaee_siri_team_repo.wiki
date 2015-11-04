@@ -9,71 +9,71 @@
 
 **Myyjän tarina**t
 1. Haluan tallentaa uusia asiakkaita.
-   a. Nimi
-   b. Puhelin
-   c. Sähköposti
-   d. Valokuva
-   e. Maa
-   f. Osoite
-   g. Vastuumyyjä
+   * a. Nimi
+*    b. Puhelin
+*    c. Sähköposti
+*    d. Valokuva
+*    e. Maa
+*    f. Osoite
+*    g. Vastuumyyjä
 
 2. Haluan tallentaa uusia asiakasyrityksiä.
-   a. Nimi
-   b. Puhelin
-   c. Osoite
-   d. Nettisivu
-   e. Y-­tunnus
+   * a. Nimi
+*    b. Puhelin
+*    c. Osoite
+*    d. Nettisivu
+*    e. Y-­tunnus
 
 3. Haluan liittää asiakkaat yrityksiin.
 
 14. Haluan tallentaa tiedot uudesta kaupasta.
-    a. Vastuumyyjä (minä)
-    b. Vastuu teknikko
-    c. N kpl asiakkaita
-    d. Toimitussopimus liitetiedostona
-    e. Toimitussopimuksen tila
-    i. draft ii.
-    signed
-    iii. delivered
-    iv. expired
-    f. Sopimuksen päättymisaika
-    g. Hinta
-    h. N kpl nootteja.
+    * a. Vastuumyyjä (minä)
+*     b. Vastuu teknikko
+*     c. N kpl asiakkaita
+*     d. Toimitussopimus liitetiedostona
+*     e. Toimitussopimuksen tila
+*     i. draft ii.
+*     signed
+*     iii. delivered
+*     iv. expired
+*     f. Sopimuksen päättymisaika
+*     g. Hinta
+*     h. N kpl nootteja.
 
 **Sihteerin tarinat**
 
 3. Haluan hakea asiakkaita hakukriteerinä
-   a. Nimi
-   b. Toimenkuva
-   c. Asiakasyritys
-   d. Toimitus
+   **a. Nimi**
+**   b. Toimenkuva**
+**   c. Asiakasyritys**
+**   d. Toimitus**
 
 **Teknikon tarinat**
 
 1. Haluan luoda uuden toimituksen tiedoilla
    a. Toimitussopimus
-   b. Vastuuteknikko
-   c. Asennusryhmä
-   d. Myyjä
-   e. Toimitusajankohta
-   i. alkamispäivämäärä
-   ii.
-   loppumispäivämäärä
-   f. Toimituksen tila
-   i. New
-   ii.
-   Started
-   iii. Postponed
-   iv. Canceled
-   v.
-   Delivered vi. Expired
+   b.*  Vastuuteknikko
+*    c. Asennusryhmä
+*    d. Myyjä
+*    e. Toimitusajankohta
+*    i. alkamispäivämäärä
+*    ii.
+*    loppumispäivämäärä
+*    f. Toimituksen tila
+*    i. New
+*    ii.
+*    Started
+*    iii. Postponed
+*    iv. Canceled
+*    v.
+*    Delivered vi. Expired
                 
 2. Haluan liittää toimitukseen teknisen määrittelyn, joka koostuu N:stä dokumentista.
 
 **Laskuttajan tarinat**
 
 2. Haluan liittää toimitukseen laskun tiedoilla
-   a. Summa
-   b. Eräpäivä
+   * a. Summa
+*    b. Eräpäivä
 
 
