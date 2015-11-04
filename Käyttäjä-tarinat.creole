@@ -2,9 +2,9 @@
 
 1. Haluan lisätä ja poistaa käyttäjiä
 
-* admin tai pomo voi antaa oikeuksia
+*  admin tai pomo voi antaa oikeuksia
 * oikeudet:
-   *  pomo ja admin
+* pomo ja admin
 * tunnukselliset
 
 **Myyjän tarina**t
