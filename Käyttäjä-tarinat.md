@@ -1,9 +1,9 @@
 Adminin tarinat
 1. Haluan lisätä ja poistaa käyttäjiä.
-admin tai pomo voi antaa oikeuksia
-oikeudet:
-pomo ja admin 
-tunnukselliset
+* admin tai pomo voi antaa oikeuksia
+* oikeudet:
+** pomo ja admin 
+** tunnukselliset
 
 Myyjän tarinat
 1. Haluan tallentaa uusia asiakkaita.
