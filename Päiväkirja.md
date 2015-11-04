@@ -19,3 +19,6 @@ koko hakemiston lisäys
 git add --all folder/
 Tagin poisto keskusvarastosta
  git push --delete origin tagin_nimi
+
+koko hakemiston lisäys
+git add --all folder/
