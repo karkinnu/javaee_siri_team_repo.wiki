@@ -142,7 +142,7 @@ Tiimin jäsenet: Kari Kinninen
 		Seija Karttunen
 GIT repo:
 
-https://github.com/karkinnu/javaee_team_r
+https://github.com/karkinnu/javaee_team_repo
 
 Riliisin tekeminen 
 git tag -a 1.0.0 -m "Release of version 1.0.0"
