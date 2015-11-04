@@ -71,6 +71,7 @@
 *    iii.Postponed
 *    iv. Canceled
 *    v. Delivered vi. Expired
+
                 
 2. Haluan liittää toimitukseen teknisen määrittelyn, joka koostuu N:stä dokumentista.
 
