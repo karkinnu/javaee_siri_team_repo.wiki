@@ -2,7 +2,11 @@ Siri - Java harjoitusprojekti
 
 Tiimin jäsenet:
 
-Jouni Hämäläinen, Kari Kinnunen,  Mika Manninen, Seija Karttunen
+Jouni Hämäläinen (BuildMasteri)
+Kari Kinnunen (Projektipäälikkö)
+Mika Manninen (GitHub, CSS)
+Seija Karttunen (Arkkitehti ja Scrum Master)
+
 
 
 - Ari on projektin asiakas
