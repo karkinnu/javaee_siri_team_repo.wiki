@@ -2,21 +2,22 @@
 
 1. Haluan lisätä ja poistaa käyttäjiä
 
-* admin tai pomo voi antaa oikeuksia
-* oikeudet:
-* pomo ja admin
-* tunnukselliset
+*    admin tai pomo voi antaa oikeuksia
+*    oikeudet:
+*       pomo ja admin
+*       tunnukselliset
 
 **Myyjän tarinat**
 
 1. Haluan tallentaa uusia asiakkaita.
-* Nimi
-* Puhelin
-* Sähköposti
-* Valokuva
-* Maa
-* Osoite
-* Vastuumyyjä
+
+*    Nimi
+*    Puhelin
+*    Sähköposti
+*    Valokuva
+*    Maa
+*    Osoite
+*    Vastuumyyjä
 
 2. Haluan tallentaa uusia asiakasyrityksiä.
 
@@ -31,22 +32,23 @@
 
 14. Haluan tallentaa tiedot uudesta kaupasta.
 
-* Vastuumyyjä (minä)
-* Vastuu teknikko
-* N kpl asiakkaita
-* Toimitussopimus liitetiedostona
-* Toimitussopimuksen tila
-* i. draft 
-* ii.signed
-* iii. delivered
-* iv. expired
-* Sopimuksen päättymisaika
-* Hinta
-* N kpl nootteja.
+*    Vastuumyyjä (minä)
+*    Vastuu teknikko
+*    N kpl asiakkaita
+*    Toimitussopimus liitetiedostona
+*    Toimitussopimuksen tila
+*    i. draft 
+*    ii.signed
+*    iii. delivered
+*    iv. expired
+*    Sopimuksen päättymisaika
+*    Hinta
+*    N kpl nootteja.
 
 **Sihteerin tarinat**
 
 3. Haluan hakea asiakkaita hakukriteerinä
+
 *    Nimi
 *    Toimenkuva
 *    Asiakasyritys
@@ -55,6 +57,7 @@
 **Teknikon tarinat**
 
 1. Haluan luoda uuden toimituksen tiedoilla
+
 *    Toimitussopimus
 *    Vastuuteknikko
 *    Asennusryhmä
@@ -74,7 +77,8 @@
 **Laskuttajan tarinat**
 
 2. Haluan liittää toimitukseen laskun tiedoilla
-   * Summa
+
+*    Summa
 *    Eräpäivä
 
 
