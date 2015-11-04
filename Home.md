@@ -1,1 +1,1 @@
-# Welcome to the javaee_team_repo wiki!
+## Welcome to the javaee_team_repo wiki!
