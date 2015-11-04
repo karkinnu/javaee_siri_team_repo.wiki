@@ -1,5 +1,10 @@
 Siri - Java harjoitusprojekti
 
+Tiimin jäsenet:
+
+Jouni Hämäläinen, Kari Kinnunen,  Mika Manninen, Seija Karttunen
+
+
 - Ari on projektin asiakas
 - Scrumiin soveltuva speksi vaatimuksista-käyttötapauskuvaus
 - Scrumiin kuuluva taskitus ja priorisointi
