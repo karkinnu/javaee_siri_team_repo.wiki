@@ -1,4 +1,5 @@
-*Siri - Java harjoitusprojekti
+Siri - Java harjoitusprojekti
+
 
 Tiimin jäsenet:
 
@@ -9,6 +10,7 @@ Kari Kinnunen (Projektipäälikkö)
 Mika Manninen (GitHub, CSS)
 
 Seija Karttunen (Arkkitehti ja Scrum Master)
+
 
 
 
