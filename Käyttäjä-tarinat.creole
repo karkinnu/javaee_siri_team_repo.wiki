@@ -2,14 +2,14 @@
 
 1. Haluan lisätä ja poistaa käyttäjiä
 
-*  admin tai pomo voi antaa oikeuksia
+* admin tai pomo voi antaa oikeuksia
 * oikeudet:
 * pomo ja admin
 * tunnukselliset
 
 **Myyjän tarina**t
 1. Haluan tallentaa uusia asiakkaita.
-   * a. Nimi
+* a. Nimi
 *    b. Puhelin
 *    c. Sähköposti
 *    d. Valokuva
