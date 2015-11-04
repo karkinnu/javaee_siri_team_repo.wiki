@@ -1,4 +1,4 @@
-=Siri - Java harjoitusprojekti=
+Siri - Java harjoitusprojekti
 
 
 Tiimin jäsenet:
