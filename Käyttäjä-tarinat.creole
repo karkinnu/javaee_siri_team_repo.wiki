@@ -43,16 +43,16 @@
 **Sihteerin tarinat**
 
 3. Haluan hakea asiakkaita hakukriteerinä
-   **a. Nimi**
-**   b. Toimenkuva**
-**   c. Asiakasyritys**
-**   d. Toimitus**
+*    a. Nimi
+*    b. Toimenkuva
+*    c. Asiakasyritys
+*    d. Toimitus
 
 **Teknikon tarinat**
 
 1. Haluan luoda uuden toimituksen tiedoilla
-   a. Toimitussopimus
-   b.*  Vastuuteknikko
+*    a. Toimitussopimus
+*    b. Vastuuteknikko
 *    c. Asennusryhmä
 *    d. Myyjä
 *    e. Toimitusajankohta
