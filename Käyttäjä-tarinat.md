@@ -6,8 +6,8 @@
 *pomo ja admin 
 *tunnukselliset
 
-Myyjän tarinat
-1. Haluan tallentaa uusia asiakkaita.
+2. Myyjän tarinat
+* Haluan tallentaa uusia asiakkaita.
    a. Nimi
    b. Puhelin
    c. Sähköposti
