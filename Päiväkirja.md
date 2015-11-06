@@ -15,6 +15,8 @@ git tag -l
 Tagin poisto paikallisesti
 git tag -d tagin_nimi
 
+PE 6.11 Etäpäivä
+
 koko hakemiston lisäys
 git add --all folder/
 Tagin poisto keskusvarastosta
